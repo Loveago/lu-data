@@ -15,7 +15,7 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Elite Buy IT",
+  title: "ELITEBYTEGH",
   description: "Fast, secure, and reliable data bundles.",
   icons: {
     icon: "/favicon.svg",
