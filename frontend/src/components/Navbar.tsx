@@ -144,7 +144,7 @@ export function Navbar() {
     else setTheme("system");
   }
 
-  const joinCommunityHref = "https://chat.whatsapp.com/DU930JTfukeH4aDoDq2et4";
+  const joinCommunityHref = "https://chat.whatsapp.com/JHj71MWLSlz6dNyO7wZHH6";
   const dashboardHref = user?.role === "ADMIN" ? "/admin" : "/dashboard";
 
   function isActive(href: string) {
