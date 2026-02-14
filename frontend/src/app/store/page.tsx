@@ -1,6 +1,7 @@
 "use client";
 
 import { useEffect, useMemo, useState } from "react";
+import Link from "next/link";
 
 import { api } from "@/lib/api";
 import type { Product } from "@/lib/types";
@@ -277,6 +278,40 @@ export default function StorePage() {
               </div>
             </div>
           ))}
+        </div>
+
+        <div className="mt-6">
+          <Link
+            href="/afa-registration"
+            className="group relative block overflow-hidden rounded-3xl bg-gradient-to-r from-emerald-500 to-teal-600 p-[1px] shadow-soft transition hover:-translate-y-[2px] hover:shadow-lg"
+          >
+            <div className="relative rounded-3xl bg-white/20 p-6 backdrop-blur dark:bg-black/25">
+              <div className="flex items-center justify-between gap-4">
+                <div className="flex items-center gap-4">
+                  <div className="flex h-14 w-14 items-center justify-center rounded-2xl bg-white shadow-sm ring-1 ring-black/5">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <path d="M9 12h6M12 9v6" stroke="#059669" strokeWidth="2" strokeLinecap="round" />
+                      <path d="M4 7a3 3 0 013-3h10a3 3 0 013 3v10a3 3 0 01-3 3H7a3 3 0 01-3-3V7z" stroke="#059669" strokeWidth="2" />
+                    </svg>
+                  </div>
+                  <div>
+                    <div className="text-lg font-semibold text-white">AFA Registration</div>
+                    <div className="mt-1 text-xs text-emerald-50 opacity-90">Quick registration service</div>
+                    <div className="mt-2 inline-flex items-center rounded-full bg-white/25 px-3 py-1 text-xs text-white dark:bg-black/20">
+                      GHS 20.00
+                    </div>
+                  </div>
+                </div>
+
+                <span className="inline-flex h-10 items-center gap-2 rounded-full bg-white px-5 text-sm font-semibold text-zinc-900 shadow-sm ring-1 ring-black/5 transition group-hover:bg-zinc-50 dark:bg-zinc-950/70 dark:text-white dark:ring-white/10 dark:group-hover:bg-zinc-900">
+                  Register
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M9 18L15 12L9 6" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+                  </svg>
+                </span>
+              </div>
+            </div>
+          </Link>
         </div>
 
         <div id="packages" className="mt-12">

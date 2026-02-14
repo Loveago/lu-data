@@ -55,6 +55,7 @@ model User {
 
   orders              Order[]
   walletTransactions  WalletTransaction[]
+  afaRegistrations    AfaRegistration[]
 }
 
 model Notification {
@@ -148,6 +149,27 @@ model OrderItem {
 
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
+}
+
+enum AfaStatus {
+  PENDING
+  PROCESSING
+  COMPLETED
+  REJECTED
+}
+
+model AfaRegistration {
+  id             String    @id @default(cuid())
+  userId         String
+  user           User      @relation(fields: [userId], references: [id])
+  fullName       String
+  dateOfBirth    String
+  ghanaCardNumber String
+  phone          String
+  status         AfaStatus @default(PENDING)
+  adminNote      String?
+  createdAt      DateTime  @default(now())
+  updatedAt      DateTime  @updatedAt
 }
 
 model WalletTransaction {

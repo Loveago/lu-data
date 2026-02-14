@@ -14,6 +14,7 @@ const productsRoutes = require('./routes/products');
 const { router: notificationsRoutes } = require('./routes/notifications');
 const walletRoutes = require('./routes/wallet');
 const hubnetRoutes = require('./routes/hubnet');
+const afaRegistrationsRoutes = require('./routes/afaRegistrations');
 
 const { startHubnetDispatcher } = require('./lib/hubnet');
 
@@ -40,6 +41,7 @@ app.use('/api/wallet', walletRoutes);
 app.use('/api/notifications', notificationsRoutes);
 app.use('/api/admin', adminRoutes);
 app.use('/api/hubnet', hubnetRoutes);
+app.use('/api/afa-registrations', afaRegistrationsRoutes);
 
 app.use((err, req, res, next) => {
   void next;
