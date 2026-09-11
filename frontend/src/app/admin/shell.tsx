@@ -99,6 +99,7 @@ export default function AdminShell({ children }: { children: React.ReactNode }) 
             <SideLink href="/admin/users" label="Users" />
             <SideLink href="/admin/categories" label="Categories" />
             <SideLink href="/admin/afa-registrations" label="AFA Registrations" />
+            <SideLink href="/admin/results-checkers" label="Results Checkers" />
           </div>
         </aside>
 
